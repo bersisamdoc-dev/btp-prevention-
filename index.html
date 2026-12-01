@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Les plus belles roses et plantes de jardin, sélectionnées avec soin et livrées chez vous en Algérie.">
+  <title>Roseraie — Roses & plantes de jardin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span>♡</span> La beauté du jardin, livrée chez vous <span class="announcement-separator">·</span> Livraison partout en Algérie</div>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Roseraie, accueil"><span class="brand-mark">r.</span><span>roseraie<span class="brand-period">.</span><small>FLEURS & JARDIN</small></span></a>
+    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a><a href="#boutique">La boutique</a><a href="#histoire">Notre histoire</a>
+    </nav>
+    <button class="cart-button" aria-label="Voir le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.1 11.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg><span>Panier</span><b class="cart-count">0</b></button>
+  </header>
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> CULTIVÉ AVEC AMOUR, EN ALGÉRIE</div>
+        <h1>Faites fleurir<br>votre <em>quotidien.</em></h1>
+        <p>Des roses éclatantes et des plantes choisies avec soin pour faire de chaque espace un petit coin de nature.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#boutique">Découvrir la collection <span>↗</span></a><div class="delivery-note"><span class="delivery-icon">✿</span><span>Fraîcheur garantie<br><b>de la pépinière à chez vous</b></span></div></div>
+        <div class="hero-stats"><div><strong>100%</strong><span>naturellement beau</span></div><div><strong>24h</strong><span>préparation soignée</span></div><div><strong>48 wilayas</strong><span>livraison disponible</span></div></div>
+      </div>
+      <div class="hero-visual"><div class="hero-image"></div><div class="hero-caption"><span class="caption-dot"></span> LA ROSE, DANS TOUS SES ÉCLATS <span>✳</span></div><div class="hero-sticker"><span>cultivé</span><strong>avec<br>amour</strong><i>✳</i></div><div class="hero-index">01 <span>—</span> 04</div></div>
+      <div class="hero-side-label">LA BEAUTÉ PREND RACINE</div>
+    </section>
+    <section class="benefits" aria-label="Nos engagements"><div><span>01</span><p><strong>Sélection exigeante</strong><small>Des variétés choisies à la main</small></p></div><div><span>02</span><p><strong>Fraîcheur garantie</strong><small>Préparées avec le plus grand soin</small></p></div><div><span>03</span><p><strong>Livraison en Algérie</strong><small>Jusqu'à votre porte, partout</small></p></div></section>
+    <section class="shop section-wrap" id="boutique">
+      <div class="section-heading"><div><div class="eyebrow"><span></span> LE JARDIN VOUS ATTEND</div><h2>Nos coups de <em>cœur</em></h2></div><a href="#produits" class="text-link">Tout voir <span>↗</span></a></div>
+      <div class="shop-controls"><div class="filters" role="group" aria-label="Filtrer les produits"><button class="filter-button active" data-filter="all">Tout voir <span>05</span></button><button class="filter-button" data-filter="rose">Les roses</button><button class="filter-button" data-filter="plante">Plantes de jardin</button></div><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" placeholder="Rechercher une fleur..." aria-label="Rechercher un produit"></label></div>
+      <div class="product-grid" id="produits">
+        <article class="product-card" data-category="rose" data-name="rose rouge grand cru"><div class="product-photo"><img src="public/images/rose-rouge.png" alt="Rose rouge en pleine floraison"><span class="product-tag">BEST-SELLER</span><button class="quick-add" aria-label="Ajouter Rose rouge au panier" data-name="Rose rouge Grand Cru" data-price="1800">+</button></div><div class="product-info"><div><span class="product-type">ROSE · ROUGE</span><h3>Rose rouge Grand Cru</h3></div><strong class="price">1 800 <small>DA</small></strong></div><p class="product-detail">Le classique intemporel, délicatement parfumé.</p></article>
+        <article class="product-card" data-category="rose" data-name="rose blush romance rose"><div class="product-photo"><img src="public/images/rose-rose.png" alt="Rose rose blush aux pétales délicats"><span class="product-tag tag-new">DOUCEUR</span><button class="quick-add" aria-label="Ajouter Rose Blush au panier" data-name="Rose Blush Romance" data-price="2000">+</button></div><div class="product-info"><div><span class="product-type">ROSE · BLUSH</span><h3>Rose Blush Romance</h3></div><strong class="price">2 000 <small>DA</small></strong></div><p class="product-detail">Une nuance poudrée qui ne passe pas inaperçue.</p></article>
+        <article class="product-card" data-category="rose" data-name="rose soleil d'or jaune"><div class="product-photo"><img src="public/images/rose-jaune.png" alt="Rose jaune soleil d'or"><span class="product-tag tag-sun">ÉCLATANTE</span><button class="quick-add" aria-label="Ajouter Rose Soleil d'Or au panier" data-name="Rose Soleil d'Or" data-price="1900">+</button></div><div class="product-info"><div><span class="product-type">ROSE · JAUNE</span><h3>Rose Soleil d'Or</h3></div><strong class="price">1 900 <small>DA</small></strong></div><p class="product-detail">Une touche de soleil pour illuminer votre jardin.</p></article>
+        <article class="product-card" data-category="plante" data-name="lavande provençale plante"><div class="product-photo"><img src="public/images/lavande.png" alt="Lavande en pot, aux fleurs violettes"><span class="product-tag tag-plant">PLANTE EN POT</span><button class="quick-add" aria-label="Ajouter Lavande Provençale au panier" data-name="Lavande Provençale" data-price="2400">+</button></div><div class="product-info"><div><span class="product-type">PLANTE · PARFUMÉE</span><h3>Lavande Provençale</h3></div><strong class="price">2 400 <small>DA</small></strong></div><p class="product-detail">Le parfum apaisant du Sud, à portée de main.</p></article>
+        <article class="product-card" data-category="plante" data-name="olivier méditerranéen plante"><div class="product-photo"><img src="public/images/olivier.png" alt="Jeune olivier en pot terracotta"><span class="product-tag tag-plant">COUP DE CŒUR</span><button class="quick-add" aria-label="Ajouter Olivier Méditerranéen au panier" data-name="Olivier Méditerranéen" data-price="6500">+</button></div><div class="product-info"><div><span class="product-type">PLANTE · MÉDITERRANÉENNE</span><h3>Olivier Méditerranéen</h3></div><strong class="price">6 500 <small>DA</small></strong></div><p class="product-detail">Un petit arbre plein de caractère et de lumière.</p></article>
+      </div>
+      <p class="no-results" hidden>Aucune fleur ne correspond à votre recherche. Essayez un autre nom.</p>
+    </section>
+    <section class="story" id="histoire"><div class="story-mark">r.</div><div class="story-copy"><div class="eyebrow"><span></span> UNE HISTOIRE DE JARDIN</div><h2>La nature a tant<br>de choses à <em>offrir.</em></h2><p>Chez Roseraie, nous croyons qu'une fleur peut tout changer. Nous sélectionnons nos roses et nos plantes avec passion pour vous aider à cultiver votre petit bonheur, un jour à la fois.</p><a class="text-link" href="#boutique">Cultivons ensemble <span>↗</span></a></div><div class="story-image"><img src="public/images/lavande.png" alt="Lavande cultivée avec soin"></div></section>
+    <section class="newsletter"><div><div class="eyebrow"><span></span> UN PEU DE VERT DANS VOTRE BOÎTE MAIL</div><h2>Faites place à <em>l'inspiration.</em></h2></div><form id="newsletter-form"><label for="email" class="sr-only">Votre adresse e-mail</label><input id="email" type="email" placeholder="Votre adresse e-mail" required><button type="submit" aria-label="S'inscrire à la newsletter">Je m'inscris <span>↗</span></button></form><p class="newsletter-message" aria-live="polite"></p></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#accueil"><span class="brand-mark">r.</span><span>roseraie<span class="brand-period">.</span><small>FLEURS & JARDIN</small></span></a><p>Un jardin qui vous ressemble, une fleur à la fois.</p><span class="copyright">© 2025 ROSERAIE. TOUJOURS EN FLEURS.</span></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="cart-panel" aria-hidden="true"><div class="cart-panel-header"><div><span class="product-type">VOTRE SÉLECTION</span><h2>Mon panier</h2></div><button class="close-cart" aria-label="Fermer le panier">×</button></div><div class="cart-items"></div><div class="cart-empty">Votre panier attend ses premières fleurs <span>✿</span></div><div class="cart-total"><span>Total</span><strong>0 DA</strong></div><button class="checkout-button">Continuer ma commande <span>↗</span></button><p class="cart-footnote">Paiement à la livraison · Partout en Algérie</p></div><div class="cart-overlay"></div>
+</body>
+</html>
